@@ -10,7 +10,7 @@ All scripts download pinned public inputs, check their SHA-256 sums and use fixe
 `season-conformal-experiments.ipynb` and `robustness-experiments.ipynb` run the yield experiments on Kaggle (Internet must be switched on).
 
 `results/` holds the output behind the paper:
-- `benchmark_runs.csv`, `benchmark_diag.csv`: crop benchmark (Table 2, Fig. 2, Table S6)
+- `benchmark_runs.csv`, `benchmark_diag.csv`: crop benchmark (Table 2, Fig. 3, Table S6)
 - `season_conformal_results.json`: summary results for both countries (US values rounded to four decimals)
 - `robustness_methods.csv`, `robustness_comparisons.csv`: Table 5 and Tables S8 and S9
 - `India_*.csv`: detailed results for India; rerun the script to get the same files for the US
