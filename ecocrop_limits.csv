@@ -1,0 +1,23 @@
+EcoPortCode,crop,ScientificName,TMIN,TOPMN,TOPMX,TMAX,RMIN,ROPMN,ROPMX,RMAX
+1574,rice,Oryza sativa,10.0,20.0,30.0,36.0,1000.0,1500.0,2000.0,4000.0
+2175,maize,Zea mays,10.0,18.0,33.0,47.0,400.0,600.0,1200.0,1800.0
+2479,chickpea,Cicer arietinum,7.0,15.0,29.0,35.0,300.0,600.0,1000.0,1800.0
+1668,kidneybeans,Phaseolus vulgaris,7.0,16.0,25.0,32.0,300.0,500.0,2000.0,4300.0
+576,pigeonpeas,Cajanus cajan,10.0,18.0,38.0,45.0,400.0,600.0,1500.0,4000.0
+2524,mothbeans,Vigna aconitifolia,13.0,24.0,32.0,45.0,400.0,500.0,900.0,2500.0
+2150,mungbean,Vigna radiata,8.0,21.0,36.0,40.0,500.0,650.0,900.0,1250.0
+2149,blackgram,Vigna mungo,8.0,22.0,35.0,40.0,530.0,650.0,900.0,2430.0
+7209,lentil,Lens culinaris,5.0,15.0,29.0,32.0,250.0,600.0,1000.0,2500.0
+1829,pomegranate,Punica granatum,8.0,23.0,32.0,40.0,400.0,900.0,1200.0,4200.0
+7848,banana,Musa acuminata,12.0,23.0,33.0,42.0,650.0,1200.0,3600.0,5000.0
+1416,mango,Mangifera indica,8.0,24.0,30.0,48.0,300.0,600.0,1500.0,2600.0
+2160,grapes,Vitis vinifera,10.0,18.0,30.0,38.0,400.0,700.0,850.0,1200.0
+708,watermelon,Citrullus lanatus,15.0,20.0,35.0,40.0,400.0,500.0,700.0,1800.0
+815,muskmelon,Cucumis melo,9.0,18.0,30.0,35.0,900.0,1000.0,1300.0,2500.0
+1407,apple,Malus domestica,8.0,14.0,27.0,33.0,500.0,700.0,2500.0,3200.0
+720,orange,Citrus sinensis,13.0,20.0,30.0,38.0,450.0,1200.0,2000.0,2700.0
+630,papaya,Carica papaya,12.0,21.0,30.0,44.0,1000.0,1500.0,2500.0,3000.0
+744,coconut,Cocos nucifera,14.0,22.0,34.0,38.0,650.0,1200.0,2400.0,4000.0
+1160,cotton,Gossypium hirsutum,15.0,22.0,36.0,42.0,450.0,750.0,1200.0,1500.0
+4849,jute,Corchorus capsularis,13.0,20.0,37.0,45.0,900.0,1500.0,3000.0,3600.0
+749,coffee,Coffea arabica,10.0,14.0,28.0,34.0,750.0,1400.0,2300.0,4200.0
