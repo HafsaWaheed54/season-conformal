@@ -1,0 +1,25 @@
+country,first vs second,score ratio,score ratio low,score ratio high,drought coverage difference,drought coverage difference low,drought coverage difference high,drought season share difference,drought season share difference low,drought season share difference high
+India,"observed>Severity-scaled, average vs observed>CQR, split",1.0064,0.9961,1.0173,0.0005,-0.0103,0.0117,0.0192,-0.1111,0.15
+India,"observed>Severity-scaled, average vs observed>CQR, average",1.0066,0.996,1.0176,0.0062,-0.0046,0.0169,0.0481,-0.0667,0.1563
+India,"observed>Severity-scaled, average vs observed>CQR, stronger regularisation, split",1.0014,0.9889,1.0151,-0.004,-0.0171,0.0095,-0.0192,-0.1494,0.101
+India,"observed>Severity-scaled, average vs observed>CQR, stronger regularisation, average",1.0017,0.9897,1.0154,-0.0005,-0.0135,0.0136,0.0096,-0.1237,0.1538
+India,"observed>Severity-scaled, reliable 80% vs observed>CQR, reliable 80%",1.0242,1.0117,1.0365,0.0104,0.0018,0.0195,-0.0192,-0.0748,0.041
+India,"observed>Severity-scaled, reliable 80% vs observed>CQR, stronger regularisation, reliable 80%",1.0195,1.0068,1.0325,0.0081,-0.004,0.0196,-0.0288,-0.0674,0.0106
+India,"observed>Severity-scaled, average vs observed>Scaled without severity, average",0.9805,0.9719,0.9877,0.0528,0.0358,0.0649,0.25,0.1385,0.3429
+India,"observed>Severity-scaled, reliable 80% vs observed>Scaled without severity, reliable 80%",0.9758,0.9662,0.987,0.0409,0.0282,0.0507,0.1538,0.0556,0.2609
+India,"calibrated on observed, forecast 0.7>Severity-scaled, reliable 80% vs calibrated on observed, forecast 0.7>Robust KL 0.05",0.801,0.7824,0.8186,-0.0418,-0.055,-0.0293,-0.1827,-0.2752,-0.093
+India,"calibrated on observed, forecast 0.5>Severity-scaled, reliable 80% vs calibrated on observed, forecast 0.5>Robust KL 0.05",0.8059,0.7863,0.8274,-0.0584,-0.0716,-0.0408,-0.25,-0.3565,-0.1442
+India,"calibrated on forecasts, forecast 0.7>Severity-scaled, reliable 80% vs calibrated on forecasts, forecast 0.7>Robust KL 0.05",0.8017,0.7837,0.8198,-0.0443,-0.0613,-0.0252,-0.1731,-0.2791,-0.0744
+India,"calibrated on forecasts, forecast 0.5>Severity-scaled, reliable 80% vs calibrated on forecasts, forecast 0.5>Robust KL 0.05",0.8005,0.7823,0.8199,-0.0507,-0.0651,-0.0349,-0.2115,-0.2893,-0.1294
+US,"observed>Severity-scaled, average vs observed>CQR, split",0.9702,0.9447,0.9992,0.0319,0.0141,0.0445,0.1186,0.014,0.2341
+US,"observed>Severity-scaled, average vs observed>CQR, average",0.9671,0.9448,0.9926,0.0258,0.0079,0.0384,0.1186,0.0,0.2353
+US,"observed>Severity-scaled, average vs observed>CQR, stronger regularisation, split",0.9898,0.9695,1.0117,0.0235,0.0128,0.0321,0.1186,0.0256,0.2041
+US,"observed>Severity-scaled, average vs observed>CQR, stronger regularisation, average",0.9873,0.9694,1.0079,0.0185,0.0073,0.0282,0.1017,0.0141,0.1951
+US,"observed>Severity-scaled, reliable 80% vs observed>CQR, reliable 80%",0.9652,0.9441,0.9858,0.0213,0.0049,0.0342,0.1017,0.0,0.1861
+US,"observed>Severity-scaled, reliable 80% vs observed>CQR, stronger regularisation, reliable 80%",0.9878,0.9699,1.007,0.0143,0.0038,0.0227,0.0339,-0.0408,0.125
+US,"observed>Severity-scaled, average vs observed>Scaled without severity, average",0.9287,0.904,0.9554,0.0997,0.0379,0.1507,0.3559,0.1463,0.5385
+US,"observed>Severity-scaled, reliable 80% vs observed>Scaled without severity, reliable 80%",0.9281,0.9038,0.9543,0.0709,0.0272,0.1109,0.2881,0.1176,0.4384
+US,"calibrated on observed, forecast 0.7>Severity-scaled, reliable 80% vs calibrated on observed, forecast 0.7>Robust KL 0.05",0.8925,0.8074,0.9717,-0.0827,-0.1219,-0.0434,-0.1525,-0.3,-0.0317
+US,"calibrated on observed, forecast 0.5>Severity-scaled, reliable 80% vs calibrated on observed, forecast 0.5>Robust KL 0.05",0.9908,0.8759,1.0931,-0.1536,-0.2016,-0.0915,-0.1864,-0.3243,-0.0909
+US,"calibrated on forecasts, forecast 0.7>Severity-scaled, reliable 80% vs calibrated on forecasts, forecast 0.7>Robust KL 0.05",0.7942,0.7305,0.8663,-0.026,-0.0448,-0.0016,-0.0508,-0.1373,0.0676
+US,"calibrated on forecasts, forecast 0.5>Severity-scaled, reliable 80% vs calibrated on forecasts, forecast 0.5>Robust KL 0.05",0.82,0.7638,0.8814,-0.0406,-0.0602,-0.0174,-0.0678,-0.1765,0.0318

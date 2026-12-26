@@ -1,0 +1,2270 @@
+{
+ "India": {
+  "n": {
+   "records": 79172,
+   "units": 575,
+   "series": 3684,
+   "state_seasons": 749,
+   "years": [
+    1997,
+    2022
+   ],
+   "All": [
+    79172,
+    749
+   ],
+   "Normal": [
+    36724,
+    333
+   ],
+   "Mild drought": [
+    13391,
+    125
+   ],
+   "Drought": [
+    12945,
+    148
+   ],
+   "Severe drought": [
+    4774,
+    66
+   ],
+   "Wet": [
+    16112,
+    143
+   ],
+   "drought_years": 22
+  },
+  "bestcrop": {
+   "rows": 11284,
+   "grown": 6.6599610067352,
+   "table": [
+    {
+     "design": "districts",
+     "weather": "district",
+     "regime": "Drought",
+     "acc": 0.2006,
+     "lo": 0.1742,
+     "hi": 0.2295,
+     "chance": 0.1755
+    },
+    {
+     "design": "districts",
+     "weather": "district",
+     "regime": "Normal",
+     "acc": 0.3419,
+     "lo": 0.3206,
+     "hi": 0.3594,
+     "chance": 0.1798
+    },
+    {
+     "design": "districts",
+     "weather": "state",
+     "regime": "Drought",
+     "acc": 0.1982,
+     "lo": 0.172,
+     "hi": 0.234,
+     "chance": 0.1755
+    },
+    {
+     "design": "districts",
+     "weather": "state",
+     "regime": "Normal",
+     "acc": 0.3813,
+     "lo": 0.364,
+     "hi": 0.4027,
+     "chance": 0.1798
+    },
+    {
+     "design": "years",
+     "weather": "district",
+     "regime": "Drought",
+     "acc": 0.1979,
+     "lo": 0.1788,
+     "hi": 0.2179,
+     "chance": 0.1746
+    },
+    {
+     "design": "years",
+     "weather": "district",
+     "regime": "Normal",
+     "acc": 0.2014,
+     "lo": 0.1748,
+     "hi": 0.2215,
+     "chance": 0.1793
+    },
+    {
+     "design": "years",
+     "weather": "state",
+     "regime": "Drought",
+     "acc": 0.1906,
+     "lo": 0.1529,
+     "hi": 0.2147,
+     "chance": 0.1746
+    },
+    {
+     "design": "years",
+     "weather": "state",
+     "regime": "Normal",
+     "acc": 0.1988,
+     "lo": 0.169,
+     "hi": 0.2212,
+     "chance": 0.1793
+    }
+   ],
+   "p_naive": 0.0008042392838153491,
+   "p_perm": 0.936063936063936
+  },
+  "leakage": {
+   "records": {
+    "rmse": 0.43155121685935,
+    "q90": 0.586265802833648,
+    "skill": 0.2562913004439725
+   },
+   "units": {
+    "rmse": 0.4910289730052169,
+    "q90": 0.6913011861702706,
+    "skill": 0.19449864548113938
+   },
+   "years": {
+    "rmse": 0.4529379482663462,
+    "q90": 0.6107134439826246,
+    "skill": 0.17345723200134888
+   },
+   "coverage in unseen seasons of intervals calibrated on held-out records": {
+    "All": 0.8906557873995857,
+    "Normal": 0.9044221762335257,
+    "Mild drought": 0.886565603763722,
+    "Drought": 0.8421011973735033,
+    "Severe drought": 0.8085462924172602,
+    "Wet": 0.9016881827209533
+   }
+  },
+  "methods": [
+   {
+    "method": "Standard",
+    "cov All": 0.903,
+    "fac All": 1.8425,
+    "score All": 2.0203,
+    "cov Normal": 0.9154,
+    "fac Normal": 1.8425,
+    "score Normal": 1.9336,
+    "cov Mild drought": 0.9001,
+    "fac Mild drought": 1.8439,
+    "score Mild drought": 1.9311,
+    "cov Drought": 0.8569,
+    "fac Drought": 1.8423,
+    "score Drought": 2.7176,
+    "cov Severe drought": 0.8247,
+    "fac Severe drought": 1.8423,
+    "score Severe drought": 3.4032,
+    "cov Wet": 0.914,
+    "fac Wet": 1.8436,
+    "score Wet": 1.7316,
+    "s90 All": 0.7216,
+    "s80 All": 0.9313,
+    "p10 All": 0.8221,
+    "s90 Drought": 0.5481,
+    "s80 Drought": 0.8173,
+    "p10 Drought": 0.7221,
+    "s90 Normal": 0.7612,
+    "s80 Normal": 0.9664,
+    "p10 Normal": 0.8502
+   },
+   {
+    "method": "Robust KL 0.05",
+    "cov All": 0.9697,
+    "fac All": 2.6711,
+    "score All": 2.3512,
+    "cov Normal": 0.9749,
+    "fac Normal": 2.6711,
+    "score Normal": 2.3242,
+    "cov Mild drought": 0.971,
+    "fac Mild drought": 2.6774,
+    "score Mild drought": 2.2563,
+    "cov Drought": 0.9441,
+    "fac Drought": 2.6628,
+    "score Drought": 2.7907,
+    "cov Severe drought": 0.9246,
+    "fac Severe drought": 2.6628,
+    "score Severe drought": 3.2774,
+    "cov Wet": 0.9773,
+    "fac Wet": 2.6737,
+    "score Wet": 2.1385,
+    "s90 All": 0.9536,
+    "s80 All": 0.9863,
+    "p10 All": 0.9325,
+    "s90 Drought": 0.8846,
+    "s80 Drought": 0.9327,
+    "p10 Drought": 0.8865,
+    "s90 Normal": 0.9664,
+    "s80 Normal": 0.9963,
+    "p10 Normal": 0.9428
+   },
+   {
+    "method": "Robust KL 0.2",
+    "cov All": 0.9945,
+    "fac All": 6.9099,
+    "score All": 4.0012,
+    "cov Normal": 0.9957,
+    "fac Normal": 6.8996,
+    "score Normal": 4.0146,
+    "cov Mild drought": 0.996,
+    "fac Mild drought": 6.9099,
+    "score Mild drought": 3.9327,
+    "cov Drought": 0.9853,
+    "fac Drought": 6.8628,
+    "score Drought": 4.159,
+    "cov Severe drought": 0.9788,
+    "fac Severe drought": 6.8628,
+    "score Severe drought": 4.4637,
+    "cov Wet": 0.998,
+    "fac Wet": 6.9436,
+    "score Wet": 3.9007,
+    "s90 All": 0.9914,
+    "s80 All": 0.9966,
+    "p10 All": 0.9877,
+    "s90 Drought": 0.9712,
+    "s80 Drought": 0.9808,
+    "p10 Drought": 0.9712,
+    "s90 Normal": 0.9925,
+    "s80 Normal": 1.0,
+    "p10 Normal": 0.992
+   },
+   {
+    "method": "Crop-conditional",
+    "cov All": 0.9022,
+    "fac All": 1.814,
+    "score All": 1.993,
+    "cov Normal": 0.9144,
+    "fac Normal": 1.814,
+    "score Normal": 1.9039,
+    "cov Mild drought": 0.8986,
+    "fac Mild drought": 1.8148,
+    "score Mild drought": 1.9013,
+    "cov Drought": 0.8552,
+    "fac Drought": 1.8109,
+    "score Drought": 2.6893,
+    "cov Severe drought": 0.824,
+    "fac Severe drought": 1.8141,
+    "score Severe drought": 3.3934,
+    "cov Wet": 0.9153,
+    "fac Wet": 1.8152,
+    "score Wet": 1.713,
+    "s90 All": 0.6873,
+    "s80 All": 0.9227,
+    "p10 All": 0.819,
+    "s90 Drought": 0.5288,
+    "s80 Drought": 0.7981,
+    "p10 Drought": 0.7203,
+    "s90 Normal": 0.7276,
+    "s80 Normal": 0.9552,
+    "p10 Normal": 0.8468
+   },
+   {
+    "method": "Season type, pooled",
+    "cov All": 0.9025,
+    "fac All": 1.8134,
+    "score All": 2.0098,
+    "cov Normal": 0.9025,
+    "fac Normal": 1.7743,
+    "score Normal": 1.9269,
+    "cov Mild drought": 0.896,
+    "fac Mild drought": 1.824,
+    "score Mild drought": 1.9323,
+    "cov Drought": 0.8999,
+    "fac Drought": 2.0942,
+    "score Drought": 2.6744,
+    "cov Severe drought": 0.8703,
+    "fac Severe drought": 2.0963,
+    "score Severe drought": 3.276,
+    "cov Wet": 0.9101,
+    "fac Wet": 1.8219,
+    "score Wet": 1.7292,
+    "s90 All": 0.7045,
+    "s80 All": 0.9296,
+    "p10 All": 0.8194,
+    "s90 Drought": 0.7019,
+    "s80 Drought": 0.8846,
+    "p10 Drought": 0.785,
+    "s90 Normal": 0.6828,
+    "s80 Normal": 0.9403,
+    "p10 Normal": 0.8235
+   },
+   {
+    "method": "Season type, season-weighted",
+    "cov All": 0.8789,
+    "fac All": 1.6945,
+    "score All": 2.0202,
+    "cov Normal": 0.8852,
+    "fac Normal": 1.6963,
+    "score Normal": 1.9309,
+    "cov Mild drought": 0.8578,
+    "fac Mild drought": 1.6824,
+    "score Mild drought": 1.9671,
+    "cov Drought": 0.8827,
+    "fac Drought": 1.9606,
+    "score Drought": 2.6817,
+    "cov Severe drought": 0.8519,
+    "fac Severe drought": 1.9606,
+    "score Severe drought": 3.3248,
+    "cov Wet": 0.8792,
+    "fac Wet": 1.6859,
+    "score Wet": 1.7363,
+    "s90 All": 0.6117,
+    "s80 All": 0.8832,
+    "p10 All": 0.7885,
+    "s90 Drought": 0.6538,
+    "s80 Drought": 0.8654,
+    "p10 Drought": 0.7782,
+    "s90 Normal": 0.6119,
+    "s80 Normal": 0.903,
+    "p10 Normal": 0.8
+   },
+   {
+    "method": "Season-reliable, unscaled",
+    "cov All": 0.9237,
+    "fac All": 1.9761,
+    "score All": 2.0406,
+    "cov Normal": 0.934,
+    "fac Normal": 1.9761,
+    "score Normal": 1.9696,
+    "cov Mild drought": 0.9211,
+    "fac Mild drought": 1.9741,
+    "score Mild drought": 1.9465,
+    "cov Drought": 0.8834,
+    "fac Drought": 1.9674,
+    "score Drought": 2.6812,
+    "cov Severe drought": 0.8515,
+    "fac Severe drought": 1.9674,
+    "score Severe drought": 3.3245,
+    "cov Wet": 0.9347,
+    "fac Wet": 1.9873,
+    "score Wet": 1.7661,
+    "s90 All": 0.8076,
+    "s80 All": 0.9656,
+    "p10 All": 0.8571,
+    "s90 Drought": 0.6635,
+    "s80 Drought": 0.8846,
+    "p10 Drought": 0.7739,
+    "s90 Normal": 0.847,
+    "s80 Normal": 0.9888,
+    "p10 Normal": 0.8747
+   },
+   {
+    "method": "Severity-scaled, average",
+    "cov All": 0.9058,
+    "fac All": 1.7389,
+    "score All": 1.8076,
+    "cov Normal": 0.9068,
+    "fac Normal": 1.6885,
+    "score Normal": 1.7374,
+    "cov Mild drought": 0.9101,
+    "fac Mild drought": 1.8014,
+    "score Mild drought": 1.7684,
+    "cov Drought": 0.8951,
+    "fac Drought": 1.9205,
+    "score Drought": 2.3659,
+    "cov Severe drought": 0.8915,
+    "fac Severe drought": 2.0084,
+    "score Severe drought": 2.9389,
+    "cov Wet": 0.9083,
+    "fac Wet": 1.7057,
+    "score Wet": 1.5517,
+    "s90 All": 0.6615,
+    "s80 All": 0.9055,
+    "p10 All": 0.8025,
+    "s90 Drought": 0.6538,
+    "s80 Drought": 0.8846,
+    "p10 Drought": 0.7713,
+    "s90 Normal": 0.6418,
+    "s80 Normal": 0.9179,
+    "p10 Normal": 0.8139
+   },
+   {
+    "method": "Severity-scaled, reliable 80%",
+    "cov All": 0.9388,
+    "fac All": 1.9175,
+    "score All": 1.8687,
+    "cov Normal": 0.9393,
+    "fac Normal": 1.8538,
+    "score Normal": 1.7986,
+    "cov Mild drought": 0.9406,
+    "fac Mild drought": 1.9959,
+    "score Mild drought": 1.844,
+    "cov Drought": 0.9302,
+    "fac Drought": 2.152,
+    "score Drought": 2.4096,
+    "cov Severe drought": 0.9244,
+    "fac Severe drought": 2.2693,
+    "score Severe drought": 2.9923,
+    "cov Wet": 0.9429,
+    "fac Wet": 1.8728,
+    "score Wet": 1.6144,
+    "s90 All": 0.8162,
+    "s80 All": 0.9605,
+    "p10 All": 0.8634,
+    "s90 Drought": 0.7981,
+    "s80 Drought": 0.9135,
+    "p10 Drought": 0.8304,
+    "s90 Normal": 0.8097,
+    "s80 Normal": 0.9627,
+    "p10 Normal": 0.8637
+   },
+   {
+    "method": "Severity-scaled, reliable 90%",
+    "cov All": 0.964,
+    "fac All": 2.1958,
+    "score All": 2.0353,
+    "cov Normal": 0.965,
+    "fac Normal": 2.1095,
+    "score Normal": 1.9623,
+    "cov Mild drought": 0.9668,
+    "fac Mild drought": 2.3081,
+    "score Mild drought": 2.0321,
+    "cov Drought": 0.9571,
+    "fac Drought": 2.5266,
+    "score Drought": 2.5764,
+    "cov Severe drought": 0.9508,
+    "fac Severe drought": 2.6948,
+    "score Severe drought": 3.1638,
+    "cov Wet": 0.9649,
+    "fac Wet": 2.1327,
+    "score Wet": 1.7692,
+    "s90 All": 0.9175,
+    "s80 All": 0.9845,
+    "p10 All": 0.9057,
+    "s90 Drought": 0.8942,
+    "s80 Drought": 0.9519,
+    "p10 Drought": 0.8861,
+    "s90 Normal": 0.8993,
+    "s80 Normal": 0.9925,
+    "p10 Normal": 0.8991
+   },
+   {
+    "method": "Severity-scaled, reliable 80%, year blocks",
+    "cov All": 0.9217,
+    "fac All": 1.8135,
+    "score All": 1.8251,
+    "cov Normal": 0.9227,
+    "fac Normal": 1.7594,
+    "score Normal": 1.7554,
+    "cov Mild drought": 0.9247,
+    "fac Mild drought": 1.8766,
+    "score Mild drought": 1.7924,
+    "cov Drought": 0.9093,
+    "fac Drought": 2.0027,
+    "score Drought": 2.3731,
+    "cov Severe drought": 0.9036,
+    "fac Severe drought": 2.1094,
+    "score Severe drought": 2.9529,
+    "cov Wet": 0.9266,
+    "fac Wet": 1.7801,
+    "score Wet": 1.571,
+    "s90 All": 0.7491,
+    "s80 All": 0.9313,
+    "p10 All": 0.8334,
+    "s90 Drought": 0.7692,
+    "s80 Drought": 0.8942,
+    "p10 Drought": 0.7814,
+    "s90 Normal": 0.7276,
+    "s80 Normal": 0.9328,
+    "p10 Normal": 0.8415
+   }
+  ],
+  "pre": [
+   {
+    "method": "Standard",
+    "cov All": 0.8907,
+    "fac All": 1.8484,
+    "score All": 2.1707,
+    "cov Normal": 0.9043,
+    "fac Normal": 1.8491,
+    "score Normal": 2.0445,
+    "cov Mild drought": 0.8827,
+    "fac Mild drought": 1.8484,
+    "score Mild drought": 2.0876,
+    "cov Drought": 0.8392,
+    "fac Drought": 1.8482,
+    "score Drought": 3.0519,
+    "cov Severe drought": 0.8106,
+    "fac Severe drought": 1.8482,
+    "score Severe drought": 3.9285,
+    "cov Wet": 0.9079,
+    "fac Wet": 1.855,
+    "score Wet": 1.8196,
+    "s90 All": 0.646,
+    "s80 All": 0.9003,
+    "p10 All": 0.8,
+    "s90 Drought": 0.5,
+    "s80 Drought": 0.7692,
+    "p10 Drought": 0.7237,
+    "s90 Normal": 0.6679,
+    "s80 Normal": 0.9366,
+    "p10 Normal": 0.8248
+   }
+  ],
+  "weighted": {
+   "Drought": {
+    "ess": 0.0716,
+    "inf": 1.0,
+    "cov": 1.0
+   },
+   "Normal": {
+    "ess": 0.3686,
+    "inf": 0.0,
+    "cov": 0.9062
+   }
+  },
+  "skill": {
+   "All": {
+    "trend": 0.10031647037735747,
+    "model": 0.18658737910381507,
+    "pre": 0.0895601592758356,
+    "mae_clim": 0.3065378522694183,
+    "mae": 0.2749754550905919,
+    "bias": 0.01842260834113507,
+    "bias_pre": 0.010830279316057234
+   },
+   "Normal": {
+    "trend": 0.09032298051499532,
+    "model": 0.13339319019561802,
+    "pre": 0.055381362229282693,
+    "mae_clim": 0.2868993216503172,
+    "mae": 0.25951788611433313,
+    "bias": 0.01695599798159214,
+    "bias_pre": 0.011113895448627453
+   },
+   "Mild drought": {
+    "trend": 0.0729631977759243,
+    "model": 0.1713590123085924,
+    "pre": 0.05381448461515692,
+    "mae_clim": 0.30293673664866677,
+    "mae": 0.278848472887573,
+    "bias": 0.03089090693629437,
+    "bias_pre": 0.01100405312862096
+   },
+   "Drought": {
+    "trend": 0.12871643161495827,
+    "model": 0.2843955807403099,
+    "pre": 0.15393468533579424,
+    "mae_clim": 0.40416988233683543,
+    "mae": 0.34481640900229527,
+    "bias": 0.01616140786069481,
+    "bias_pre": -0.00879206035150748
+   },
+   "Severe drought": {
+    "trend": 0.16912073908275171,
+    "model": 0.3341941678107997,
+    "pre": 0.19902877520035545,
+    "mae_clim": 0.49842432743684373,
+    "mae": 0.402828787174744,
+    "bias": 0.03136753340887598,
+    "bias_pre": -0.027012136231499027
+   },
+   "Wet": {
+    "trend": 0.09819947502508286,
+    "model": 0.1526145363171637,
+    "pre": 0.09289820741198296,
+    "mae_clim": 0.27585148859703995,
+    "mae": 0.25087596609963814,
+    "bias": 0.013266062609694651,
+    "bias_pre": 0.020835465948253723
+   }
+  },
+  "skill_ci": {
+   "All": [
+    0.13327629401112082,
+    0.241646419524083
+   ],
+   "Normal": [
+    0.08434686957808882,
+    0.19098113682731532
+   ],
+   "Drought": [
+    0.16883291831639483,
+    0.3546775290017004
+   ],
+   "Severe drought": [
+    0.13434927040566108,
+    0.42156108576773665
+   ]
+  },
+  "contrasts": {
+   "pre: drought minus normal": [
+    -0.0651475545937672,
+    -0.08784212222182697,
+    -0.03716978086880251
+   ],
+   "Standard: drought minus normal": [
+    -0.0585399974395876,
+    -0.07943930231441428,
+    -0.03141362978068623
+   ],
+   "average: drought minus normal": [
+    -0.011751028382503081,
+    -0.02744398103998027,
+    0.005165201391097792
+   ],
+   "reliable 80%: drought minus normal": [
+    -0.009060660190077119,
+    -0.022605729027590143,
+    0.005047507200728411
+   ],
+   "score ratio, reliable 80% / KL 0.05": [
+    0.7947696739886888,
+    0.776320395552758,
+    0.8120730521331115
+   ],
+   "score ratio, average / Standard": [
+    0.894748121284817,
+    0.8825672070232398,
+    0.9064396536182663
+   ],
+   "drought coverage, average": [
+    0.8950946311317111,
+    0.8740730830347374,
+    0.9161090715174623
+   ],
+   "drought coverage, reliable 80%": [
+    0.9302433371958285,
+    0.9124198902436195,
+    0.9478136068521386
+   ]
+  },
+  "breach": {
+   "pre": {
+    "All": 0.11185772747941192,
+    "Normal": 0.09623134734778346,
+    "Mild drought": 0.12202225375252035,
+    "Drought": 0.1765160293549633,
+    "Severe drought": 0.20632593213238373,
+    "Wet": 0.08707795431976167
+   },
+   "std": {
+    "All": 0.09826706411357551,
+    "Normal": 0.08637403332970264,
+    "Mild drought": 0.09633335822567396,
+    "Drought": 0.1458478176902279,
+    "Severe drought": 0.15354000837871806,
+    "Wet": 0.08875372393247269
+   },
+   "new": {
+    "All": 0.0695068963775072,
+    "Normal": 0.06597865156301057,
+    "Mild drought": 0.06228063624822642,
+    "Drought": 0.08651989185013519,
+    "Severe drought": 0.08525345622119816,
+    "Wet": 0.0698857994041708
+   }
+  },
+  "crops": {
+   "Arhar/Tur": {
+    "pre": [
+     0.0879,
+     0.1558
+    ],
+    "std": [
+     0.0771,
+     0.1308
+    ],
+    "new": [
+     0.0668,
+     0.0767
+    ]
+   },
+   "Bajra": {
+    "pre": [
+     0.0951,
+     0.1688
+    ],
+    "std": [
+     0.0844,
+     0.1405
+    ],
+    "new": [
+     0.0687,
+     0.0755
+    ]
+   },
+   "Cotton(lint)": {
+    "pre": [
+     0.1649,
+     0.2969
+    ],
+    "std": [
+     0.124,
+     0.1967
+    ],
+    "new": [
+     0.07,
+     0.0733
+    ]
+   },
+   "Groundnut": {
+    "pre": [
+     0.0803,
+     0.175
+    ],
+    "std": [
+     0.0675,
+     0.1599
+    ],
+    "new": [
+     0.0675,
+     0.0889
+    ]
+   },
+   "Jowar": {
+    "pre": [
+     0.1123,
+     0.2453
+    ],
+    "std": [
+     0.0957,
+     0.1795
+    ],
+    "new": [
+     0.0671,
+     0.096
+    ]
+   },
+   "Maize": {
+    "pre": [
+     0.1008,
+     0.1309
+    ],
+    "std": [
+     0.0917,
+     0.1066
+    ],
+    "new": [
+     0.0622,
+     0.0806
+    ]
+   },
+   "Moong(Green Gram)": {
+    "pre": [
+     0.1361,
+     0.2367
+    ],
+    "std": [
+     0.1291,
+     0.2175
+    ],
+    "new": [
+     0.0769,
+     0.1037
+    ]
+   },
+   "Ragi": {
+    "pre": [
+     0.0524,
+     0.1365
+    ],
+    "std": [
+     0.0533,
+     0.1128
+    ],
+    "new": [
+     0.0596,
+     0.1098
+    ]
+   },
+   "Rice": {
+    "pre": [
+     0.0477,
+     0.109
+    ],
+    "std": [
+     0.0473,
+     0.089
+    ],
+    "new": [
+     0.0551,
+     0.088
+    ]
+   },
+   "Sesamum": {
+    "pre": [
+     0.1019,
+     0.1947
+    ],
+    "std": [
+     0.0874,
+     0.1736
+    ],
+    "new": [
+     0.0575,
+     0.0891
+    ]
+   },
+   "Soyabean": {
+    "pre": [
+     0.1018,
+     0.1756
+    ],
+    "std": [
+     0.097,
+     0.1452
+    ],
+    "new": [
+     0.0756,
+     0.0735
+    ]
+   },
+   "Urad": {
+    "pre": [
+     0.1016,
+     0.1758
+    ],
+    "std": [
+     0.1006,
+     0.1546
+    ],
+    "new": [
+     0.0747,
+     0.0945
+    ]
+   }
+  },
+  "hot_not_dry": {
+   "n": 2215,
+   "threshold": 0.46053930453108527,
+   "pre": 0.9011286681715576,
+   "Standard": 0.9006772009029346,
+   "Severity-scaled, average": 0.8961625282167043,
+   "Severity-scaled, reliable 80%": 0.9295711060948081
+  },
+  "severity": [
+   {
+    "lo": -101,
+    "hi": -40,
+    "n": 2263,
+    "Standard": [
+     0.7623,
+     1.842
+    ],
+    "Robust KL 0.05": [
+     0.886,
+     2.663
+    ],
+    "Severity-scaled, average": [
+     0.8833,
+     2.308
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9165,
+     2.676
+    ]
+   },
+   {
+    "lo": -40,
+    "hi": -30,
+    "n": 2511,
+    "Standard": [
+     0.8809,
+     1.842
+    ],
+    "Robust KL 0.05": [
+     0.9594,
+     2.663
+    ],
+    "Severity-scaled, average": [
+     0.8988,
+     1.827
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9315,
+     2.04
+    ]
+   },
+   {
+    "lo": -30,
+    "hi": -20,
+    "n": 8171,
+    "Standard": [
+     0.8757,
+     1.839
+    ],
+    "Robust KL 0.05": [
+     0.9555,
+     2.658
+    ],
+    "Severity-scaled, average": [
+     0.8972,
+     1.874
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9337,
+     2.095
+    ]
+   },
+   {
+    "lo": -20,
+    "hi": -10,
+    "n": 13391,
+    "Standard": [
+     0.9001,
+     1.844
+    ],
+    "Robust KL 0.05": [
+     0.971,
+     2.677
+    ],
+    "Severity-scaled, average": [
+     0.9101,
+     1.801
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9406,
+     1.996
+    ]
+   },
+   {
+    "lo": -10,
+    "hi": 0,
+    "n": 16463,
+    "Standard": [
+     0.9094,
+     1.842
+    ],
+    "Robust KL 0.05": [
+     0.9718,
+     2.671
+    ],
+    "Severity-scaled, average": [
+     0.9057,
+     1.697
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9386,
+     1.86
+    ]
+   },
+   {
+    "lo": 0,
+    "hi": 10,
+    "n": 13675,
+    "Standard": [
+     0.9168,
+     1.843
+    ],
+    "Robust KL 0.05": [
+     0.9756,
+     2.668
+    ],
+    "Severity-scaled, average": [
+     0.9019,
+     1.678
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9345,
+     1.841
+    ]
+   },
+   {
+    "lo": 10,
+    "hi": 20,
+    "n": 6586,
+    "Standard": [
+     0.9274,
+     1.844
+    ],
+    "Robust KL 0.05": [
+     0.9813,
+     2.672
+    ],
+    "Severity-scaled, average": [
+     0.92,
+     1.695
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9511,
+     1.86
+    ]
+   },
+   {
+    "lo": 20,
+    "hi": 40,
+    "n": 12422,
+    "Standard": [
+     0.9059,
+     1.844
+    ],
+    "Robust KL 0.05": [
+     0.9756,
+     2.672
+    ],
+    "Severity-scaled, average": [
+     0.907,
+     1.742
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9419,
+     1.921
+    ]
+   },
+   {
+    "lo": 40,
+    "hi": 500,
+    "n": 3690,
+    "Standard": [
+     0.9415,
+     1.843
+    ],
+    "Robust KL 0.05": [
+     0.9832,
+     2.686
+    ],
+    "Severity-scaled, average": [
+     0.9127,
+     1.58
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9463,
+     1.711
+    ]
+   }
+  ],
+  "labels": {
+   "0": {
+    "mean": 0.9176209128215583,
+    "below80": 0.020833333333333332,
+    "q": [
+     0.8403176229508197,
+     0.8926158301158301,
+     0.9171532728973771,
+     0.9477058029689608,
+     0.9955128205128205
+    ],
+    "years": 18
+   },
+   "1": {
+    "mean": 0.8597265956034686,
+    "below80": 0.2727272727272727,
+    "q": [
+     0.6334008638420403,
+     0.7891064841778295,
+     0.8909090909090909,
+     0.9591716304416703,
+     1.0
+    ],
+    "years": 22
+   },
+   "2": {
+    "mean": 0.8824675911688576,
+    "below80": 0.2034090909090909,
+    "q": [
+     0.6786164864352114,
+     0.8279078626490071,
+     0.9080459770114943,
+     0.9668713639301875,
+     1.0
+    ],
+    "years": 22
+   },
+   "5": {
+    "mean": 0.8997869600816288,
+    "below80": 0.13522727272727272,
+    "q": [
+     0.7272463002114166,
+     0.8527131782945736,
+     0.9177202335618178,
+     0.9651162790697675,
+     1.0
+    ],
+    "years": 22
+   },
+   "10": {
+    "mean": 0.9053155805286748,
+    "below80": 0.11704545454545455,
+    "q": [
+     0.7429563492063492,
+     0.8563821960203539,
+     0.927359160334638,
+     0.9680493143704253,
+     1.0
+    ],
+    "years": 22
+   },
+   "20": {
+    "mean": 0.9072081933227847,
+    "below80": 0.09090909090909091,
+    "q": [
+     0.7683438380542785,
+     0.8563821960203539,
+     0.9264305177111717,
+     0.9680988898242661,
+     1.0
+    ],
+    "years": 22
+   }
+  },
+  "forward": {
+   "start": 2010,
+   "skill": {
+    "All": 0.13636767354242696,
+    "Normal": 0.11662077188212538,
+    "Mild drought": 0.1547098158010669,
+    "Drought": 0.07766817028195194,
+    "Severe drought": 0.015225435338234394,
+    "Wet": 0.20513184861699074
+   },
+   "n": {
+    "All": 41565,
+    "Normal": 21073,
+    "Mild drought": 3829,
+    "Drought": 4352,
+    "Severe drought": 1122,
+    "Wet": 12311
+   },
+   "methods": [
+    {
+     "method": "Standard",
+     "cov All": 0.8822,
+     "fac All": 1.8503,
+     "score All": 2.1079,
+     "cov Normal": 0.8944,
+     "fac Normal": 1.8503,
+     "score Normal": 2.1607,
+     "cov Mild drought": 0.8054,
+     "fac Mild drought": 1.8389,
+     "score Mild drought": 2.4411,
+     "cov Drought": 0.8552,
+     "fac Drought": 1.8471,
+     "score Drought": 2.2939,
+     "cov Severe drought": 0.8369,
+     "fac Severe drought": 1.8632,
+     "score Severe drought": 2.5838,
+     "cov Wet": 0.8948,
+     "fac Wet": 1.8503,
+     "score Wet": 1.8481,
+     "s90 All": 0.6382,
+     "s80 All": 0.8783,
+     "p10 All": 0.7835,
+     "s90 Drought": 0.4444,
+     "s80 Drought": 0.7778,
+     "p10 Drought": 0.7795,
+     "s90 Normal": 0.6282,
+     "s80 Normal": 0.9167,
+     "p10 Normal": 0.8029
+    },
+    {
+     "method": "Robust KL 0.05",
+     "cov All": 0.9683,
+     "fac All": 2.7441,
+     "score All": 2.3938,
+     "cov Normal": 0.9708,
+     "fac Normal": 2.7441,
+     "score Normal": 2.4963,
+     "cov Mild drought": 0.9446,
+     "fac Mild drought": 2.7441,
+     "score Mild drought": 2.3601,
+     "cov Drought": 0.9589,
+     "fac Drought": 2.7441,
+     "score Drought": 2.4613,
+     "cov Severe drought": 0.9554,
+     "fac Severe drought": 2.7387,
+     "score Severe drought": 2.673,
+     "cov Wet": 0.9747,
+     "fac Wet": 2.7387,
+     "score Wet": 2.2049,
+     "s90 All": 0.9605,
+     "s80 All": 0.9901,
+     "p10 All": 0.9306,
+     "s90 Drought": 1.0,
+     "s80 Drought": 1.0,
+     "p10 Drought": 0.9082,
+     "s90 Normal": 0.9423,
+     "s80 Normal": 0.9872,
+     "p10 Normal": 0.9345
+    },
+    {
+     "method": "Severity-scaled, average",
+     "cov All": 0.8772,
+     "fac All": 1.7461,
+     "score All": 1.9764,
+     "cov Normal": 0.8686,
+     "fac Normal": 1.6923,
+     "score Normal": 2.0508,
+     "cov Mild drought": 0.848,
+     "fac Mild drought": 1.8725,
+     "score Mild drought": 2.2336,
+     "cov Drought": 0.9095,
+     "fac Drought": 1.9357,
+     "score Drought": 2.0809,
+     "cov Severe drought": 0.9064,
+     "fac Severe drought": 2.0128,
+     "score Severe drought": 2.3685,
+     "cov Wet": 0.8896,
+     "fac Wet": 1.7357,
+     "score Wet": 1.7322,
+     "s90 All": 0.5625,
+     "s80 All": 0.8355,
+     "p10 All": 0.7723,
+     "s90 Drought": 0.7037,
+     "s80 Drought": 0.963,
+     "p10 Drought": 0.8612,
+     "s90 Normal": 0.4872,
+     "s80 Normal": 0.8013,
+     "p10 Normal": 0.7536
+    },
+    {
+     "method": "Severity-scaled, reliable 80%",
+     "cov All": 0.9138,
+     "fac All": 1.9106,
+     "score All": 2.009,
+     "cov Normal": 0.9068,
+     "fac Normal": 1.8445,
+     "score Normal": 2.0758,
+     "cov Mild drought": 0.8887,
+     "fac Mild drought": 2.0609,
+     "score Mild drought": 2.2151,
+     "cov Drought": 0.9396,
+     "fac Drought": 2.1373,
+     "score Drought": 2.1585,
+     "cov Severe drought": 0.9385,
+     "fac Severe drought": 2.2482,
+     "score Severe drought": 2.4398,
+     "cov Wet": 0.9245,
+     "fac Wet": 1.9013,
+     "score Wet": 1.7776,
+     "s90 All": 0.7336,
+     "s80 All": 0.9243,
+     "p10 All": 0.8225,
+     "s90 Drought": 0.8889,
+     "s80 Drought": 0.963,
+     "p10 Drought": 0.9037,
+     "s90 Normal": 0.6795,
+     "s80 Normal": 0.9103,
+     "p10 Normal": 0.8114
+    }
+   ]
+  }
+ },
+ "US": {
+  "n": {
+   "records": 50158,
+   "units": 702,
+   "series": 1404,
+   "state_seasons": 351,
+   "years": [
+    1980,
+    2018
+   ],
+   "All": [
+    50158,
+    351
+   ],
+   "Normal": [
+    24672,
+    177
+   ],
+   "Mild drought": [
+    7790,
+    54
+   ],
+   "Drought": [
+    8910,
+    59
+   ],
+   "Severe drought": [
+    4200,
+    28
+   ],
+   "Wet": [
+    8786,
+    61
+   ],
+   "drought_years": 19
+  },
+  "leakage": {
+   "records": {
+    "rmse": 0.1308,
+    "q90": 0.1991,
+    "skill": 0.7892
+   },
+   "units": {
+    "rmse": 0.1879,
+    "q90": 0.2984,
+    "skill": 0.6425
+   },
+   "years": {
+    "rmse": 0.1743,
+    "q90": 0.2615,
+    "skill": 0.6246
+   },
+   "coverage in unseen seasons of intervals calibrated on held-out records": {
+    "All": 0.8271,
+    "Normal": 0.872,
+    "Mild drought": 0.7951,
+    "Drought": 0.716,
+    "Severe drought": 0.6624,
+    "Wet": 0.8421
+   }
+  },
+  "methods": [
+   {
+    "method": "Standard",
+    "cov All": 0.9039,
+    "fac All": 1.297,
+    "score All": 0.7991,
+    "cov Normal": 0.9364,
+    "fac Normal": 1.2993,
+    "score Normal": 0.6671,
+    "cov Mild drought": 0.8956,
+    "fac Mild drought": 1.2962,
+    "score Mild drought": 0.7986,
+    "cov Drought": 0.82,
+    "fac Drought": 1.293,
+    "score Drought": 1.1231,
+    "cov Severe drought": 0.7838,
+    "fac Severe drought": 1.2919,
+    "score Severe drought": 1.2914,
+    "cov Wet": 0.9052,
+    "fac Wet": 1.2997,
+    "score Wet": 0.8416,
+    "s90 All": 0.6467,
+    "s80 All": 0.8148,
+    "p10 All": 0.7179,
+    "s90 Drought": 0.3898,
+    "s80 Drought": 0.5763,
+    "p10 Drought": 0.5782,
+    "s90 Normal": 0.7232,
+    "s80 Normal": 0.8927,
+    "p10 Normal": 0.7897
+   },
+   {
+    "method": "Robust KL 0.05",
+    "cov All": 0.9688,
+    "fac All": 1.52,
+    "score All": 0.9403,
+    "cov Normal": 0.9847,
+    "fac Normal": 1.5234,
+    "score Normal": 0.8807,
+    "cov Mild drought": 0.9685,
+    "fac Mild drought": 1.5194,
+    "score Mild drought": 0.9283,
+    "cov Drought": 0.9327,
+    "fac Drought": 1.5189,
+    "score Drought": 1.0811,
+    "cov Severe drought": 0.9167,
+    "fac Severe drought": 1.5189,
+    "score Severe drought": 1.1725,
+    "cov Wet": 0.9608,
+    "fac Wet": 1.5195,
+    "score Wet": 0.9755,
+    "s90 All": 0.8889,
+    "s80 All": 0.9573,
+    "p10 All": 0.8895,
+    "s90 Drought": 0.7119,
+    "s80 Drought": 0.8814,
+    "p10 Drought": 0.7872,
+    "s90 Normal": 0.9492,
+    "s80 Normal": 0.9887,
+    "p10 Normal": 0.9483
+   },
+   {
+    "method": "Robust KL 0.2",
+    "cov All": 0.9939,
+    "fac All": 2.0066,
+    "score All": 1.4116,
+    "cov Normal": 0.9978,
+    "fac Normal": 2.0081,
+    "score Normal": 1.3984,
+    "cov Mild drought": 0.9947,
+    "fac Mild drought": 2.0127,
+    "score Mild drought": 1.4105,
+    "cov Drought": 0.9852,
+    "fac Drought": 1.9963,
+    "score Drought": 1.4467,
+    "cov Severe drought": 0.9779,
+    "fac Severe drought": 1.9955,
+    "score Severe drought": 1.4723,
+    "cov Wet": 0.9912,
+    "fac Wet": 2.0066,
+    "score Wet": 1.414,
+    "s90 All": 0.9829,
+    "s80 All": 0.9943,
+    "p10 All": 0.98,
+    "s90 Drought": 0.9661,
+    "s80 Drought": 1,
+    "p10 Drought": 0.9513,
+    "s90 Normal": 0.9944,
+    "s80 Normal": 1,
+    "p10 Normal": 0.9943
+   },
+   {
+    "method": "Crop-conditional",
+    "cov All": 0.9041,
+    "fac All": 1.2905,
+    "score All": 0.799,
+    "cov Normal": 0.9364,
+    "fac Normal": 1.2917,
+    "score Normal": 0.6683,
+    "cov Mild drought": 0.896,
+    "fac Mild drought": 1.295,
+    "score Mild drought": 0.7981,
+    "cov Drought": 0.8199,
+    "fac Drought": 1.2926,
+    "score Drought": 1.1209,
+    "cov Severe drought": 0.7831,
+    "fac Severe drought": 1.2926,
+    "score Severe drought": 1.2819,
+    "cov Wet": 0.9063,
+    "fac Wet": 1.2863,
+    "score Wet": 0.8401,
+    "s90 All": 0.6439,
+    "s80 All": 0.812,
+    "p10 All": 0.7074,
+    "s90 Drought": 0.3729,
+    "s80 Drought": 0.5593,
+    "p10 Drought": 0.5842,
+    "s90 Normal": 0.7288,
+    "s80 Normal": 0.8927,
+    "p10 Normal": 0.7944
+   },
+   {
+    "method": "Season type, pooled",
+    "cov All": 0.9039,
+    "fac All": 1.263,
+    "score All": 0.7825,
+    "cov Normal": 0.9057,
+    "fac Normal": 1.2496,
+    "score Normal": 0.6493,
+    "cov Mild drought": 0.8996,
+    "fac Mild drought": 1.3013,
+    "score Mild drought": 0.8011,
+    "cov Drought": 0.902,
+    "fac Drought": 1.4296,
+    "score Drought": 1.0636,
+    "cov Severe drought": 0.8798,
+    "fac Severe drought": 1.4277,
+    "score Severe drought": 1.1782,
+    "cov Wet": 0.9048,
+    "fac Wet": 1.3013,
+    "score Wet": 0.8549,
+    "s90 All": 0.604,
+    "s80 All": 0.8063,
+    "p10 All": 0.7222,
+    "s90 Drought": 0.6271,
+    "s80 Drought": 0.7627,
+    "p10 Drought": 0.7232,
+    "s90 Normal": 0.5593,
+    "s80 Normal": 0.8079,
+    "p10 Normal": 0.7108
+   },
+   {
+    "method": "Season type, season-weighted",
+    "cov All": 0.9249,
+    "fac All": 1.2895,
+    "score All": 0.7933,
+    "cov Normal": 0.929,
+    "fac Normal": 1.2823,
+    "score Normal": 0.6592,
+    "cov Mild drought": 0.92,
+    "fac Mild drought": 1.3425,
+    "score Mild drought": 0.8098,
+    "cov Drought": 0.9223,
+    "fac Drought": 1.4916,
+    "score Drought": 1.0733,
+    "cov Severe drought": 0.9043,
+    "fac Severe drought": 1.4844,
+    "score Severe drought": 1.1719,
+    "cov Wet": 0.9201,
+    "fac Wet": 1.3447,
+    "score Wet": 0.8715,
+    "s90 All": 0.7037,
+    "s80 All": 0.8718,
+    "p10 All": 0.7667,
+    "s90 Drought": 0.6949,
+    "s80 Drought": 0.8305,
+    "p10 Drought": 0.7691,
+    "s90 Normal": 0.6836,
+    "s80 Normal": 0.8814,
+    "p10 Normal": 0.7666
+   },
+   {
+    "method": "Season-reliable, unscaled",
+    "cov All": 0.945,
+    "fac All": 1.3973,
+    "score All": 0.8415,
+    "cov Normal": 0.9688,
+    "fac Normal": 1.3998,
+    "score Normal": 0.7498,
+    "cov Mild drought": 0.9422,
+    "fac Mild drought": 1.3966,
+    "score Mild drought": 0.8328,
+    "cov Drought": 0.8862,
+    "fac Drought": 1.3943,
+    "score Drought": 1.0609,
+    "cov Severe drought": 0.8621,
+    "fac Severe drought": 1.3934,
+    "score Severe drought": 1.1848,
+    "cov Wet": 0.9401,
+    "fac Wet": 1.3968,
+    "score Wet": 0.884,
+    "s90 All": 0.8091,
+    "s80 All": 0.9031,
+    "p10 All": 0.8061,
+    "s90 Drought": 0.5932,
+    "s80 Drought": 0.6949,
+    "p10 Drought": 0.7112,
+    "s90 Normal": 0.8701,
+    "s80 Normal": 0.9605,
+    "p10 Normal": 0.8778
+   },
+   {
+    "method": "Severity-scaled, average",
+    "cov All": 0.9184,
+    "fac All": 1.251,
+    "score All": 0.6885,
+    "cov Normal": 0.9272,
+    "fac Normal": 1.2272,
+    "score Normal": 0.5791,
+    "cov Mild drought": 0.9172,
+    "fac Mild drought": 1.2729,
+    "score Mild drought": 0.701,
+    "cov Drought": 0.9226,
+    "fac Drought": 1.3907,
+    "score Drought": 0.9026,
+    "cov Severe drought": 0.9243,
+    "fac Severe drought": 1.4726,
+    "score Severe drought": 1.0455,
+    "cov Wet": 0.8906,
+    "fac Wet": 1.2244,
+    "score Wet": 0.7679,
+    "s90 All": 0.7265,
+    "s80 All": 0.8946,
+    "p10 All": 0.7922,
+    "s90 Drought": 0.7119,
+    "s80 Drought": 0.8814,
+    "p10 Drought": 0.7956,
+    "s90 Normal": 0.7514,
+    "s80 Normal": 0.904,
+    "p10 Normal": 0.8059
+   },
+   {
+    "method": "Severity-scaled, reliable 80%",
+    "cov All": 0.9461,
+    "fac All": 1.2929,
+    "score All": 0.7159,
+    "cov Normal": 0.9543,
+    "fac Normal": 1.2651,
+    "score Normal": 0.6086,
+    "cov Mild drought": 0.9431,
+    "fac Mild drought": 1.3175,
+    "score Mild drought": 0.7297,
+    "cov Drought": 0.9501,
+    "fac Drought": 1.4571,
+    "score Drought": 0.9427,
+    "cov Severe drought": 0.9471,
+    "fac Severe drought": 1.5513,
+    "score Severe drought": 1.0944,
+    "cov Wet": 0.9215,
+    "fac Wet": 1.2633,
+    "score Wet": 0.7752,
+    "s90 All": 0.8291,
+    "s80 All": 0.9402,
+    "p10 All": 0.85,
+    "s90 Drought": 0.7966,
+    "s80 Drought": 0.9661,
+    "p10 Drought": 0.8562,
+    "s90 Normal": 0.8588,
+    "s80 Normal": 0.9548,
+    "p10 Normal": 0.8611
+   },
+   {
+    "method": "Severity-scaled, reliable 90%",
+    "cov All": 0.9687,
+    "fac All": 1.3568,
+    "score All": 0.7866,
+    "cov Normal": 0.9747,
+    "fac Normal": 1.3217,
+    "score Normal": 0.6759,
+    "cov Mild drought": 0.968,
+    "fac Mild drought": 1.3892,
+    "score Mild drought": 0.7995,
+    "cov Drought": 0.9752,
+    "fac Drought": 1.5769,
+    "score Drought": 1.0554,
+    "cov Severe drought": 0.9726,
+    "fac Severe drought": 1.7095,
+    "score Severe drought": 1.2259,
+    "cov Wet": 0.9457,
+    "fac Wet": 1.3183,
+    "score Wet": 0.8136,
+    "s90 All": 0.9088,
+    "s80 All": 0.9744,
+    "p10 All": 0.9085,
+    "s90 Drought": 0.9153,
+    "s80 Drought": 1,
+    "p10 Drought": 0.9117,
+    "s90 Normal": 0.9209,
+    "s80 Normal": 0.9887,
+    "p10 Normal": 0.9164
+   },
+   {
+    "method": "Severity-scaled, reliable 80%, year blocks",
+    "cov All": 0.9369,
+    "fac All": 1.2766,
+    "score All": 0.7039,
+    "cov Normal": 0.9454,
+    "fac Normal": 1.2506,
+    "score Normal": 0.5969,
+    "cov Mild drought": 0.9336,
+    "fac Mild drought": 1.2997,
+    "score Mild drought": 0.7168,
+    "cov Drought": 0.9437,
+    "fac Drought": 1.4338,
+    "score Drought": 0.9232,
+    "cov Severe drought": 0.9426,
+    "fac Severe drought": 1.5229,
+    "score Severe drought": 1.0747,
+    "cov Wet": 0.9092,
+    "fac Wet": 1.2464,
+    "score Wet": 0.7703,
+    "s90 All": 0.7977,
+    "s80 All": 0.9316,
+    "p10 All": 0.8264,
+    "s90 Drought": 0.7966,
+    "s80 Drought": 0.9492,
+    "p10 Drought": 0.8555,
+    "s90 Normal": 0.8023,
+    "s80 Normal": 0.9435,
+    "p10 Normal": 0.8555
+   }
+  ],
+  "pre": [
+   {
+    "method": "Standard",
+    "cov All": 0.8661,
+    "fac All": 1.2582,
+    "score All": 0.8828,
+    "cov Normal": 0.9099,
+    "fac Normal": 1.2594,
+    "score Normal": 0.6678,
+    "cov Mild drought": 0.8561,
+    "fac Mild drought": 1.2567,
+    "score Mild drought": 0.8405,
+    "cov Drought": 0.7418,
+    "fac Drought": 1.2549,
+    "score Drought": 1.5394,
+    "cov Severe drought": 0.6717,
+    "fac Severe drought": 1.2549,
+    "score Severe drought": 1.9507,
+    "cov Wet": 0.878,
+    "fac Wet": 1.2567,
+    "score Wet": 0.8585,
+    "s90 All": 0.5214,
+    "s80 All": 0.7464,
+    "p10 All": 0.6105,
+    "s90 Drought": 0.2373,
+    "s80 Drought": 0.4576,
+    "p10 Drought": 0.4828,
+    "s90 Normal": 0.6045,
+    "s80 Normal": 0.8362,
+    "p10 Normal": 0.736
+   }
+  ],
+  "weighted": {
+   "Drought": {
+    "ess": 0.0661,
+    "inf": 1,
+    "cov": 1
+   },
+   "Normal": {
+    "ess": 0.1879,
+    "inf": 0.0004,
+    "cov": 0.9101
+   }
+  },
+  "skill": {
+   "All": {
+    "trend": 0.3553,
+    "model": 0.6447,
+    "pre": 0.5838,
+    "mae_clim": 0.2096,
+    "mae": 0.1172,
+    "bias": 0.0141,
+    "bias_pre": 0.0114
+   },
+   "Normal": {
+    "trend": 0.4383,
+    "model": 0.6224,
+    "pre": 0.5952,
+    "mae_clim": 0.1784,
+    "mae": 0.1012,
+    "bias": 0.0205,
+    "bias_pre": 0.0182
+   },
+   "Mild drought": {
+    "trend": 0.3235,
+    "model": 0.6056,
+    "pre": 0.5767,
+    "mae_clim": 0.1976,
+    "mae": 0.1232,
+    "bias": 0.0154,
+    "bias_pre": 0.0227
+   },
+   "Drought": {
+    "trend": 0.2384,
+    "model": 0.6994,
+    "pre": 0.5821,
+    "mae_clim": 0.2984,
+    "mae": 0.1592,
+    "bias": 0.0203,
+    "bias_pre": -0.0167
+   },
+   "Severe drought": {
+    "trend": 0.1985,
+    "model": 0.7365,
+    "pre": 0.6001,
+    "mae_clim": 0.3664,
+    "mae": 0.1771,
+    "bias": 0.002,
+    "bias_pre": -0.0635
+   },
+   "Wet": {
+    "trend": 0.4879,
+    "model": 0.5979,
+    "pre": 0.5717,
+    "mae_clim": 0.2176,
+    "mae": 0.1141,
+    "bias": -0.0093,
+    "bias_pre": -0.0008
+   }
+  },
+  "skill_ci": {
+   "All": [
+    0.5423,
+    0.7228
+   ],
+   "Normal": [
+    0.5329,
+    0.697
+   ],
+   "Drought": [
+    0.5105,
+    0.7972
+   ],
+   "Severe drought": [
+    0.48,
+    0.839
+   ]
+  },
+  "contrasts": {
+   "pre: drought minus normal": [
+    -0.1682,
+    -0.2194,
+    -0.1027
+   ],
+   "Standard: drought minus normal": [
+    -0.1164,
+    -0.1648,
+    -0.0657
+   ],
+   "average: drought minus normal": [
+    -0.0047,
+    -0.0341,
+    0.0245
+   ],
+   "reliable 80%: drought minus normal": [
+    -0.0042,
+    -0.0261,
+    0.0183
+   ],
+   "score ratio, reliable 80% / KL 0.05": [
+    0.7614,
+    0.7178,
+    0.809
+   ],
+   "score ratio, average / Standard": [
+    0.8617,
+    0.8387,
+    0.8865
+   ],
+   "drought coverage, average": [
+    0.9226,
+    0.8943,
+    0.9489
+   ],
+   "drought coverage, reliable 80%": [
+    0.9501,
+    0.9304,
+    0.9694
+   ]
+  },
+  "breach": {
+   "pre": {
+    "All": 0.1391,
+    "Normal": 0.095,
+    "Mild drought": 0.1388,
+    "Drought": 0.2604,
+    "Severe drought": 0.3436,
+    "Wet": 0.1403
+   },
+   "std": {
+    "All": 0.0986,
+    "Normal": 0.0652,
+    "Mild drought": 0.1094,
+    "Drought": 0.1641,
+    "Severe drought": 0.1957,
+    "Wet": 0.1168
+   },
+   "new": {
+    "All": 0.0573,
+    "Normal": 0.0443,
+    "Mild drought": 0.0606,
+    "Drought": 0.0557,
+    "Severe drought": 0.0619,
+    "Wet": 0.0926
+   }
+  },
+  "crops": {
+   "corn": {
+    "pre": [
+     0.0945,
+     0.2873
+    ],
+    "std": [
+     0.0594,
+     0.1847
+    ],
+    "new": [
+     0.0368,
+     0.0662
+    ]
+   },
+   "soybean": {
+    "pre": [
+     0.0956,
+     0.2334
+    ],
+    "std": [
+     0.0709,
+     0.1434
+    ],
+    "new": [
+     0.0519,
+     0.0451
+    ]
+   }
+  },
+  "hot_not_dry": {
+   "n": 1546,
+   "threshold": 1.2023,
+   "pre": 0.9114,
+   "Standard": 0.8946,
+   "Severity-scaled, average": 0.9023,
+   "Severity-scaled, reliable 80%": 0.9308
+  },
+  "severity": [
+   {
+    "lo": -101,
+    "hi": -40,
+    "n": 1600,
+    "Standard": [
+     0.7844,
+     1.292
+    ],
+    "Robust KL 0.05": [
+     0.9319,
+     1.525
+    ],
+    "Severity-scaled, average": [
+     0.9625,
+     1.519
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9738,
+     1.602
+    ]
+   },
+   {
+    "lo": -40,
+    "hi": -30,
+    "n": 2600,
+    "Standard": [
+     0.7835,
+     1.292
+    ],
+    "Robust KL 0.05": [
+     0.9073,
+     1.518
+    ],
+    "Severity-scaled, average": [
+     0.9008,
+     1.405
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9308,
+     1.47
+    ]
+   },
+   {
+    "lo": -30,
+    "hi": -20,
+    "n": 4710,
+    "Standard": [
+     0.8522,
+     1.296
+    ],
+    "Robust KL 0.05": [
+     0.9469,
+     1.519
+    ],
+    "Severity-scaled, average": [
+     0.921,
+     1.321
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9527,
+     1.374
+    ]
+   },
+   {
+    "lo": -20,
+    "hi": -10,
+    "n": 7790,
+    "Standard": [
+     0.8956,
+     1.296
+    ],
+    "Robust KL 0.05": [
+     0.9685,
+     1.519
+    ],
+    "Severity-scaled, average": [
+     0.9172,
+     1.273
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9431,
+     1.317
+    ]
+   },
+   {
+    "lo": -10,
+    "hi": 0,
+    "n": 7488,
+    "Standard": [
+     0.9408,
+     1.297
+    ],
+    "Robust KL 0.05": [
+     0.987,
+     1.523
+    ],
+    "Severity-scaled, average": [
+     0.9263,
+     1.227
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9555,
+     1.266
+    ]
+   },
+   {
+    "lo": 0,
+    "hi": 10,
+    "n": 9406,
+    "Standard": [
+     0.9288,
+     1.301
+    ],
+    "Robust KL 0.05": [
+     0.9826,
+     1.524
+    ],
+    "Severity-scaled, average": [
+     0.9214,
+     1.227
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9484,
+     1.265
+    ]
+   },
+   {
+    "lo": 10,
+    "hi": 20,
+    "n": 7778,
+    "Standard": [
+     0.9412,
+     1.3
+    ],
+    "Robust KL 0.05": [
+     0.985,
+     1.523
+    ],
+    "Severity-scaled, average": [
+     0.9352,
+     1.227
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9601,
+     1.264
+    ]
+   },
+   {
+    "lo": 20,
+    "hi": 40,
+    "n": 7168,
+    "Standard": [
+     0.9568,
+     1.3
+    ],
+    "Robust KL 0.05": [
+     0.995,
+     1.524
+    ],
+    "Severity-scaled, average": [
+     0.9229,
+     1.206
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.9526,
+     1.24
+    ]
+   },
+   {
+    "lo": 40,
+    "hi": 500,
+    "n": 1618,
+    "Standard": [
+     0.6768,
+     1.277
+    ],
+    "Robust KL 0.05": [
+     0.8096,
+     1.471
+    ],
+    "Severity-scaled, average": [
+     0.7478,
+     1.355
+    ],
+    "Severity-scaled, reliable 80%": [
+     0.7837,
+     1.423
+    ]
+   }
+  ],
+  "labels": {
+   "0": {
+    "mean": 0.9083,
+    "below80": 0,
+    "q": [
+     0.8361,
+     0.8874,
+     0.9114,
+     0.9377,
+     0.9488
+    ],
+    "years": 17
+   },
+   "1": {
+    "mean": 0.8507,
+    "below80": 0.3132,
+    "q": [
+     0.5131,
+     0.7521,
+     0.9071,
+     0.9916,
+     1
+    ],
+    "years": 19
+   },
+   "2": {
+    "mean": 0.8923,
+    "below80": 0.2158,
+    "q": [
+     0.6268,
+     0.8221,
+     0.9461,
+     0.9949,
+     1
+    ],
+    "years": 19
+   },
+   "5": {
+    "mean": 0.9161,
+    "below80": 0.1158,
+    "q": [
+     0.7237,
+     0.8667,
+     0.9472,
+     1,
+     1
+    ],
+    "years": 19
+   },
+   "10": {
+    "mean": 0.9267,
+    "below80": 0.1066,
+    "q": [
+     0.7499,
+     0.8867,
+     0.9615,
+     1,
+     1
+    ],
+    "years": 19
+   },
+   "20": {
+    "mean": 0.9288,
+    "below80": 0.0934,
+    "q": [
+     0.7559,
+     0.8839,
+     0.962,
+     1,
+     1
+    ],
+    "years": 19
+   }
+  },
+  "forward": {
+   "start": 2000,
+   "skill": {
+    "All": 0.6426,
+    "Normal": 0.7216,
+    "Mild drought": 0.4766,
+    "Drought": 0.2953,
+    "Severe drought": 0.244,
+    "Wet": 0.7992
+   },
+   "n": {
+    "All": 23272,
+    "Normal": 12102,
+    "Mild drought": 3342,
+    "Drought": 2942,
+    "Severe drought": 1468,
+    "Wet": 4886
+   },
+   "methods": [
+    {
+     "method": "Standard",
+     "cov All": 0.9108,
+     "fac All": 1.3169,
+     "score All": 0.7931,
+     "cov Normal": 0.9365,
+     "fac Normal": 1.3177,
+     "score Normal": 0.6938,
+     "cov Mild drought": 0.8857,
+     "fac Mild drought": 1.3192,
+     "score Mild drought": 0.8504,
+     "cov Drought": 0.7689,
+     "fac Drought": 1.3192,
+     "score Drought": 1.405,
+     "cov Severe drought": 0.733,
+     "fac Severe drought": 1.3007,
+     "score Severe drought": 1.6621,
+     "cov Wet": 0.9501,
+     "fac Wet": 1.3055,
+     "score Wet": 0.6315,
+     "s90 All": 0.6082,
+     "s80 All": 0.8421,
+     "p10 All": 0.7222,
+     "s90 Drought": 0.2727,
+     "s80 Drought": 0.5,
+     "p10 Drought": 0.5763,
+     "s90 Normal": 0.6444,
+     "s80 Normal": 0.8889,
+     "p10 Normal": 0.7955
+    },
+    {
+     "method": "Robust KL 0.05",
+     "cov All": 0.9737,
+     "fac All": 1.5437,
+     "score All": 0.9565,
+     "cov Normal": 0.9848,
+     "fac Normal": 1.5482,
+     "score Normal": 0.9106,
+     "cov Mild drought": 0.968,
+     "fac Mild drought": 1.554,
+     "score Mild drought": 0.9755,
+     "cov Drought": 0.9062,
+     "fac Drought": 1.5482,
+     "score Drought": 1.2535,
+     "cov Severe drought": 0.889,
+     "fac Severe drought": 1.5221,
+     "score Severe drought": 1.4233,
+     "cov Wet": 0.9906,
+     "fac Wet": 1.5383,
+     "score Wet": 0.8785,
+     "s90 All": 0.9006,
+     "s80 All": 0.9766,
+     "p10 All": 0.9107,
+     "s90 Drought": 0.5455,
+     "s80 Drought": 0.9091,
+     "p10 Drought": 0.806,
+     "s90 Normal": 0.9556,
+     "s80 Normal": 0.9889,
+     "p10 Normal": 0.9411
+    },
+    {
+     "method": "Severity-scaled, average",
+     "cov All": 0.9182,
+     "fac All": 1.263,
+     "score All": 0.6752,
+     "cov Normal": 0.9295,
+     "fac Normal": 1.2491,
+     "score Normal": 0.5985,
+     "cov Mild drought": 0.9141,
+     "fac Mild drought": 1.2994,
+     "score Mild drought": 0.719,
+     "cov Drought": 0.878,
+     "fac Drought": 1.4282,
+     "score Drought": 1.1026,
+     "cov Severe drought": 0.861,
+     "fac Severe drought": 1.4674,
+     "score Severe drought": 1.312,
+     "cov Wet": 0.9171,
+     "fac Wet": 1.221,
+     "score Wet": 0.578,
+     "s90 All": 0.7193,
+     "s80 All": 0.924,
+     "p10 All": 0.81,
+     "s90 Drought": 0.5,
+     "s80 Drought": 0.9091,
+     "p10 Drought": 0.8037,
+     "s90 Normal": 0.7889,
+     "s80 Normal": 0.9444,
+     "p10 Normal": 0.8325
+    },
+    {
+     "method": "Severity-scaled, reliable 80%",
+     "cov All": 0.9484,
+     "fac All": 1.3031,
+     "score All": 0.7004,
+     "cov Normal": 0.9584,
+     "fac Normal": 1.2865,
+     "score Normal": 0.6304,
+     "cov Mild drought": 0.9491,
+     "fac Mild drought": 1.3462,
+     "score Mild drought": 0.7419,
+     "cov Drought": 0.9086,
+     "fac Drought": 1.4881,
+     "score Drought": 1.0979,
+     "cov Severe drought": 0.8876,
+     "fac Severe drought": 1.5285,
+     "score Severe drought": 1.293,
+     "cov Wet": 0.9474,
+     "fac Wet": 1.2561,
+     "score Wet": 0.6061,
+     "s90 All": 0.848,
+     "s80 All": 0.9825,
+     "p10 All": 0.875,
+     "s90 Drought": 0.6364,
+     "s80 Drought": 0.9545,
+     "p10 Drought": 0.83,
+     "s90 Normal": 0.9,
+     "s80 Normal": 0.9889,
+     "p10 Normal": 0.9
+    }
+   ]
+  }
+ }
+}

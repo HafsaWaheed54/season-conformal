@@ -1,0 +1,14 @@
+{
+ "eco_check": {
+  "rain_viable": 0.9295454545454546,
+  "temp_viable": 0.985909090909091
+ },
+ "env": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "lightgbm": "4.7.0",
+  "sklearn": "1.9.1",
+  "seconds": 90
+ }
+}
